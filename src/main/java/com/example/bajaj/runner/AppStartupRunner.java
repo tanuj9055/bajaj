@@ -12,7 +12,9 @@ private String chooseSqlQueryForReg(String regNo) {
     }
 
     if (lastTwo % 2 == 1) {
-        return "/* QUESTION 1: Final SQL */\n" +
+       return "/* QUESTION 1 placeholder */ SELECT 1;";
+    } else {
+        return "/* QUESTION 2: Final SQL */\n" +
                "SELECT p.AMOUNT AS SALARY, " +
                "CONCAT(e.FIRST_NAME, ' ', e.LAST_NAME) AS NAME, " +
                "TIMESTAMPDIFF(YEAR, e.DOB, CURDATE()) AS AGE, " +
@@ -23,7 +25,6 @@ private String chooseSqlQueryForReg(String regNo) {
                "WHERE DAY(p.PAYMENT_TIME) <> 1 " +
                "ORDER BY p.AMOUNT DESC " +
                "LIMIT 1;";
-    } else {
-        return "/* QUESTION 2 placeholder */ SELECT 1;";
+        
     }
 }

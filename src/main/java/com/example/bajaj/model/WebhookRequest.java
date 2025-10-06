@@ -18,7 +18,6 @@ public class WebhookRequest {
 
     public String getRegNo() { return regNo; }
     public void setRegNo(String regNo) { this.regNo = regNo; }
-
     public String getEmail() { return email; }
     public void setEmail(String email) { this.email = email; }
 }
